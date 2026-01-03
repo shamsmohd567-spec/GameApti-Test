@@ -10,6 +10,7 @@ import { AnimatePresence } from 'framer-motion';
 
 import { useAuth } from './context/AuthContext';
 import { AuthModal } from './components/Auth/AuthModal';
+import { Analytics } from "@vercel/analytics/react";
 
 function App() {
   const { gameState, startGame, onBubbleClick, quitGame } = useGameEngine();
@@ -105,6 +106,7 @@ function App() {
           onLogin={() => setShowAuth(true)}
         />
       )}
+      <Analytics />
     </div>
   );
 }
