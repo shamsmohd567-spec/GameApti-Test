@@ -1,0 +1,30 @@
+.bubble-container {
+    position: absolute;
+    border-radius: 50%;
+    background: radial-gradient(120% 120% at 30% 30%, rgba(255, 255, 255, 0.15) 0%, rgba(255, 255, 255, 0.01) 100%);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    box-shadow:
+        0 8px 32px 0 rgba(0, 0, 0, 0.3),
+        inset 0 0 20px rgba(255, 255, 255, 0.05);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--text-color);
+    font-weight: bold;
+    /* Responsive font size */
+    font-size: clamp(1rem, 2.5vw, 1.5rem);
+    user-select: none;
+    z-index: 10;
+    /* Ensure centering transform is applied if not done inline */
+    transform: translate(-50%, -50%);
+}
+
+.bubble-content {
+    pointer-events: none;
+    /* Let click pass to container */
+}
+
+/* Optional: Different colors for different difficulties or just random? 
+   We keep it uniform glass look for now, maybe add subtle hue rotation */
