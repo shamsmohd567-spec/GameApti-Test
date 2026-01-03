@@ -11,6 +11,7 @@ import { AnimatePresence } from 'framer-motion';
 import { useAuth } from './context/AuthContext';
 import { AuthModal } from './components/Auth/AuthModal';
 import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 function App() {
   const { gameState, startGame, onBubbleClick, quitGame } = useGameEngine();
@@ -107,6 +108,7 @@ function App() {
         />
       )}
       <Analytics />
+      <SpeedInsights />
     </div>
   );
 }
